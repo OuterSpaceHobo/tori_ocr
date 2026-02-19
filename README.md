@@ -7,7 +7,7 @@
 
 ## About
 
-ToriOCR is a free macOS desktop tool that captures text from any screen region and recognizes selected language. Look up characters in local dictionaries, hear pronunciations, translate, and export flashcards to Anki.
+ToriOCR is a free macOS desktop tool that captures text from any screen region and recognizes selected language. Look up characters in local dictionaries, hear pronunciations, translate, and export flashcards to Anki. [Watch demo](https://www.youtube.com/watch?v=oLmTHv5g_Y8)
 
 <img width="351" height="501" alt="Screenshot 2026-02-12 at 09 14 22" src="https://github.com/user-attachments/assets/b997b3a3-d38a-492d-9618-687586da330c" />
 <img width="351" height="501" alt="Screenshot 2026-02-12 at 09 14 55" src="https://github.com/user-attachments/assets/eadac3f3-fa59-495a-9610-46947761e532" />
