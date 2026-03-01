@@ -15,7 +15,7 @@ ToriOCR is a free macOS desktop tool that captures text from any screen region a
 ## Features
 
 - **Screen region capture** — works system-wide over any application
-- **OCR via macOS Vision** — Japanese, Korean, Chinese
+- **OCR with macOS Vision or PaddleOCR** — Japanese, Korean, Chinese
 - **Built-in translation** — powered by Apple Translation (macOS 15+)
 - **CJK character dictionaries** — KANJIDIC2, CEDICT, KEDICT with detailed entries
 - **Text-to-speech** — TTS pronunciation for captured text
@@ -70,3 +70,7 @@ ToriOCR is built with Tauri & React. Dictionaries created with the help of these
 - [KANJIDIC2](http://www.edrdg.org/wiki/index.php/KANJIDIC_Project) — Japanese kanji dictionary (CC BY-SA 4.0)
 - [CEDICT](https://cc-cedict.org/) — Chinese-English dictionary (CC BY-SA 4.0)
 - [KEDICT](https://github.com/garfieldnate/KEDICT) — Korean-English dictionary
+- [OAR-OCR](https://github.com/aspect-build/oar-ocr) — PaddleOCR on ONNX Runtime (Apache 2.0) © Wang Xin
+- [ORT](https://github.com/pykeio/ort) — ONNX Runtime Rust bindings (MIT / Apache 2.0) © pykeio
+- [ONNX Runtime](https://github.com/microsoft/onnxruntime) — (MIT) © Microsoft Corporation
+- [PaddleOCR Models](https://github.com/PaddlePaddle/PaddleOCR) — Pre-trained ONNX models (Apache 2.0) © PaddlePaddle Authors
